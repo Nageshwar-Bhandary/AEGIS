@@ -1,0 +1,29 @@
+{
+  "dataset": "KavachScam-18K",
+  "vocab_size": 15000,
+  "metrics": {
+    "scam_accuracy": 0.9996296296296296,
+    "scam_f1": 0.9997019374068554,
+    "scam_roc_auc": 1.0,
+    "archetype_accuracy": 1.0
+  },
+  "archetypes": {
+    "0": "benign_bank_service",
+    "1": "benign_courier_delivery",
+    "2": "benign_family_urgent",
+    "3": "benign_general_call",
+    "4": "benign_police_verification",
+    "5": "cbi_ed_money_laundering",
+    "6": "fedex_customs_drugs",
+    "7": "police_digital_arrest",
+    "8": "rbi_escrow_verification",
+    "9": "trai_sim_blocking"
+  },
+  "features": {
+    "ngram_range": [
+      1,
+      3
+    ],
+    "max_features": 15000
+  }
+}

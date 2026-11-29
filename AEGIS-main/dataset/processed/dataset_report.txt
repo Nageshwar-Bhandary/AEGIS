@@ -1,0 +1,29 @@
+================ KAVACHSCAM DATASET AUDIT REPORT ================
+Total Validated Unique Samples: 18000
+Scam Samples:   11197 (62.2%)
+Benign Samples: 6803 (37.8%)
+
+--- Multi-Label Frequencies across Entire Dataset ---
+Authority Impersonation : 11197 (62.2%)
+Urgency Language        : 13215 (73.4%)
+Isolation Tactics       : 3428 (19.0%)
+Threat Language         : 11197 (62.2%)
+Payment Demand          : 3852 (21.4%)
+
+--- Archetype Distribution ---
+  fedex_customs_drugs              : 2761 (15.3%)
+  trai_sim_blocking                : 2518 (14.0%)
+  cbi_ed_money_laundering          : 2490 (13.8%)
+  benign_family_urgent             : 2018 (11.2%)
+  rbi_escrow_verification          : 1832 (10.2%)
+  benign_courier_delivery          : 1731 (9.6%)
+  benign_bank_service              : 1607 (8.9%)
+  police_digital_arrest            : 1596 (8.9%)
+  benign_police_verification       : 844 (4.7%)
+  benign_general_call              : 603 (3.4%)
+
+--- Source Breakdown ---
+  slot_combinatorial               : 9466 (52.6%)
+  augmented_asr                    : 8522 (47.3%)
+  real_transcript                  : 12 (0.1%)
+================================================================

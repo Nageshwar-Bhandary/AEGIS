@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "AEGIS",
+    "slug": "ageis-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "scheme": "ageis",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F172A"
+    },
+    "android": {
+      "package": "com.ageis.mobile",
+      "usesCleartextTraffic": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0F172A"
+      },
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE",
+        "RECORD_AUDIO",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_AUDIO",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ]
+    },
+    "plugins": [
+      "expo-asset",
+      "./plugins/withWhisperAndroid",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow AEGIS to access your microphone to analyze live voice audio for scam detection."
+        }
+      ],
+      [
+        "expo-share-intent",
+        {
+          "androidIntentFilters": [
+            "audio/*"
+          ],
+          "androidMultiIntentFilters": [
+            "audio/*"
+          ],
+          "disableIOS": true
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "f22a2dd5-5391-4c07-b848-cd02c6b8149c"
+      }
+    },
+    "owner": "srujanhm"
+  }
+}
